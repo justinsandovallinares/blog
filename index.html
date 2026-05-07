@@ -1,0 +1,333 @@
+# Blog con comentarios guardados para todos los usuarios
+
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Moderno</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Segoe UI', sans-serif;
+    }
+
+    body{
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      min-height:100vh;
+      padding:40px;
+      color:white;
+    }
+
+    .container{
+      max-width:950px;
+      margin:auto;
+      background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(10px);
+      border-radius:20px;
+      padding:30px;
+      box-shadow:0 8px 30px rgba(0,0,0,0.3);
+    }
+
+    h1{
+      text-align:center;
+      margin-bottom:25px;
+      font-size:42px;
+      color:#fff;
+      text-shadow:2px 2px 10px rgba(0,0,0,0.3);
+    }
+
+    .subtitulo{
+      text-align:center;
+      margin-bottom:30px;
+      color:#dfe9ff;
+      font-size:18px;
+    }
+
+    .blog-contenido{
+      background:white;
+      color:#333;
+      padding:25px;
+      border-radius:15px;
+      font-size:17px;
+      line-height:1.8;
+      box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .blog-contenido h2{
+      margin-bottom:15px;
+      color:#1e3c72;
+    }
+
+    .blog-contenido p{
+      margin-bottom:15px;
+      text-align:justify;
+    }
+
+    .preview{
+      margin-top:30px;
+      display:flex;
+      gap:20px;
+      justify-content:center;
+      flex-wrap:wrap;
+    }
+
+    .preview img{
+      width:260px;
+      height:180px;
+      object-fit:cover;
+      border-radius:15px;
+      border:4px solid white;
+      transition:0.4s;
+      box-shadow:0 5px 15px rgba(0,0,0,0.3);
+    }
+
+    .preview img:hover{
+      transform:scale(1.05);
+    }
+
+    .comentarios{
+      margin-top:40px;
+    }
+
+    .comentarios h2{
+      margin-bottom:15px;
+      font-size:30px;
+      color:#fff;
+    }
+
+    .comentarios textarea{
+      width:100%;
+      height:120px;
+      border:none;
+      border-radius:15px;
+      padding:15px;
+      resize:none;
+      outline:none;
+      font-size:16px;
+      color:#333;
+    }
+
+    button{
+      margin-top:15px;
+      background: linear-gradient(45deg,#ff416c,#ff4b2b);
+      border:none;
+      padding:14px 25px;
+      border-radius:12px;
+      color:white;
+      font-size:17px;
+      cursor:pointer;
+      transition:0.3s;
+      box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    button:hover{
+      transform:translateY(-3px);
+      background: linear-gradient(45deg,#ff4b2b,#ff416c);
+    }
+
+    .lista-comentarios{
+      margin-top:25px;
+    }
+
+    .comentario{
+      background:white;
+      color:#333;
+      padding:15px;
+      border-radius:12px;
+      margin-bottom:15px;
+      animation:aparecer 0.5s ease;
+      box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    @keyframes aparecer{
+      from{
+        opacity:0;
+        transform:translateY(20px);
+      }
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+    }
+
+    footer{
+      text-align:center;
+      margin-top:30px;
+      color:#d9e4ff;
+      font-size:14px;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>✨ los carros en mi vida ✨</h1>
+
+    <p class="subtitulo">
+      Mi pasión por los carros deportivos
+    </p>
+
+    <div class="blog-contenido">
+
+      <p>
+       Escogí hablar de carros porque es algo que me apasiona mucho.
+
+Desde pequeño a mi me gustan mucho los carros y me encantan por las películas y caricaturas por ejemplo el rayo mcqueen y rápido y furiosos.
+
+El primer carro que me gusto fue el mitsubishi eclipse que es un carro muy icónico de rápido y furiosos 1, ese es el primer carro de la saga y me gustaba mucho por los colores y forma ya que es de color verde brillante y capa de fibra de carbono, tiene un motor de 1.5L turboalimento de 4 cilindros con inyección directa a los pistones que genera 163 caballos de fuerza aproximadamente y con 250 Niutons metros de torque.
+
+Después de el eclipse comenzó a gustarme el toyota supra MK4 de 1998 este carro era un adelantado a su época, ya que poseía una gran aerodinámica para su fecha de lanzamiento y también tiene uno de los motores mas codiciados del mundo el famoso 2JZ, ya que al ser un motor de hierro forjado es casi indestructible, alcanza la cantidad de 382 caballos de fuerza completamente stock sin ninguna modificación, ya con modificación ay carros de este tipo que an llegado a alcanzar los 3,000 caballos de fuerza, super increíble para un carro de “baja calidad” pero es una bestia sobre ruedas y por eso fue uno de mis favoritos.
+
+Este carro fue mi favorito durante mas o menos 7 años, asta que llego “el carro de mis sueños” un carro que fue temido en las carreras alemanas siendo un carro japonés, este carro fue la competencia de Toyota supra durante mucho tiempo asta que este carro lo sobrepaso por creces. Este carro domino japón en la década de los 2000’s y ya que fue, es y será una bestia con su motor RB26DETT con un bloque de 2.6L y de 6 cilindros en línea, con 24 válvulas y doble turbocompresor el famoso “Twin Turbo o TT”.
+
+Del carro de cual estoy hablando es el famoso Nissan Skyline GTR r34 de 1999 este carro es mi favorito desde ace unos 3 años y me gusta este carro porque lo manejó uno de mis actores favoritos que es Paul Walker que sale en las películas rápidos y furiosos, también este carro me gusta porque tiene una gran capacidad de tuneo y tiene una gran estética y con un White body es uno de los mejores carros del mundo para mi. Para los coleccionistas es un gran tesoro ya que es muy codiciado.
+
+En las carreras este carro fue conocido como Godzilla ya que en las carreras era de color azul, de 10 campeonatos este nissan gano 8 y por eso su apodo.
+
+Y pues esta es mi historia de porque me gustan tanto los carros y solo ago la invitación a las demas personas a que se metan a el mundo de los carros ya que es un mundo muy interesante y bonito.
+      </p>
+
+    </div>
+
+    <!-- IMAGENES FIJAS -->
+<div class="preview">
+
+  <img src="eclipce.jpeg" alt="Mitsubishi Eclipse">
+
+  <img src="supra.jpeg" alt="Toyota Supra MK4">
+
+  <img src="skylane.jpeg" alt="Nissan Skyline GTR R34">
+
+</div>
+    <!-- COMENTARIOS -->
+    <div class="comentarios">
+
+      <h2>💬 Comentarios</h2>
+
+      <textarea
+      id="comentarioTexto"
+      placeholder="Escribe un comentario..."></textarea>
+
+      <button onclick="agregarComentario()">
+        Publicar Comentario
+      </button>
+
+      <div class="lista-comentarios" id="listaComentarios"></div>
+
+    </div>
+
+    <footer>
+      © 2026 - Blog Diseñado con HTML, CSS y JavaScript
+    </footer>
+
+  </div>
+
+  <!-- FIREBASE -->
+
+  <script type="module">
+
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+
+    import {
+      getFirestore,
+      collection,
+      addDoc,
+      onSnapshot,
+      query,
+      orderBy,
+      serverTimestamp
+    }
+    from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+
+    // CONFIGURACION FIREBASE
+    // CAMBIA ESTOS DATOS POR LOS TUYOS
+
+    const firebaseConfig = {
+      apiKey: "TU_API_KEY",
+      authDomain: "TU_PROYECTO.firebaseapp.com",
+      projectId: "TU_PROJECT_ID",
+      storageBucket: "TU_PROYECTO.appspot.com",
+      messagingSenderId: "TU_ID",
+      appId: "TU_APP_ID"
+    };
+
+
+    // INICIAR FIREBASE
+
+    const app = initializeApp(firebaseConfig);
+
+    const db = getFirestore(app);
+
+
+    // MOSTRAR COMENTARIOS EN TIEMPO REAL
+
+    const listaComentarios =
+    document.getElementById("listaComentarios");
+
+    const q = query(
+      collection(db, "comentarios"),
+      orderBy("fecha", "desc")
+    );
+
+    onSnapshot(q, (snapshot) => {
+
+      listaComentarios.innerHTML = "";
+
+      snapshot.forEach((doc) => {
+
+        const datos = doc.data();
+
+        const comentario =
+        document.createElement("div");
+
+        comentario.classList.add("comentario");
+
+        comentario.innerHTML =
+        "👤 Usuario:<br><br>" + datos.texto;
+
+        listaComentarios.appendChild(comentario);
+
+      });
+
+    });
+
+
+    // AGREGAR COMENTARIO
+
+    window.agregarComentario = async function(){
+
+      const texto =
+      document.getElementById("comentarioTexto").value;
+
+      if(texto.trim() !== ""){
+
+        await addDoc(collection(db, "comentarios"), {
+
+          texto: texto,
+
+          fecha: serverTimestamp()
+
+        });
+
+        document.getElementById("comentarioTexto").value = "";
+
+      }
+
+    }
+
+  </script>
+
+</body>
+</html>
+```
+
